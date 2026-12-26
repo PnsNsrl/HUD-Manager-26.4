@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "hudmanager",
+  "version": "4.1.1",
+  "name": "HUD Manager",
+  "description": "Manages HUD elements gracefully.",
+  "license": "MIT",
+  "authors": [ "i5wear" ],
+  "contributors": [ "Ferinjoque" ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/HUD-Manager",
+    "issues": "https://github.com/i5wear/HUD-Manager/issues"
+  },
+  "icon": "assets/hudmanager/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "com.github.i5wear.hudmanager.fabric.ClientEntry" ],
+    "modmenu": [ "com.github.i5wear.hudmanager.fabric.ModMenuEntry" ]
+  },
+  "mixins": [ "hudmanager.mixins.json" ],
+  "depends": {
+    "minecraft": ">=26.4 <=26.4.1",
+    "fabric-api": "*"
+  }
+}

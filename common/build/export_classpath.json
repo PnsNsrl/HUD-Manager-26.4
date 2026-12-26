@@ -1,0 +1,14 @@
+{
+  "projectPath": ":common",
+  "classpaths": {
+    "test": [
+      "C:\\Works\\mods\\HUD-Manager-latest\\common\\build\\classes\\java\\test",
+      "C:\\Works\\mods\\HUD-Manager-latest\\common\\build\\resources\\test"
+    ],
+    "main": [
+      "C:\\Works\\mods\\HUD-Manager-latest\\common\\build\\classes\\java\\main",
+      "C:\\Works\\mods\\HUD-Manager-latest\\common\\build\\resources\\main",
+      "C:\\Works\\mods\\HUD-Manager-latest\\common\\build\\libs\\common.jar"
+    ]
+  }
+}

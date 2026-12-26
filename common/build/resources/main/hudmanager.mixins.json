@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.github.i5wear.hudmanager.common.mixin",
+  "client": [
+    "DebugScreenOverlayMixin",
+    "GuiGraphicsExtractorMixin",
+    "GuiRendererMixin",
+    "GuiRenderStateMixin",
+    "GuiTextRenderStateMixin",
+    "HudMixin",
+    "PictureInPictureRendererMixin",
+    "SubtitleOverlayMixin",
+    "ToastManagerMixin",
+    "WidgetTooltipHolderMixin",
+    "WindowMixin"
+  ]
+}
